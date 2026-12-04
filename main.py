@@ -125,7 +125,7 @@ def afficher_menu():
     print("4. Modifier une tâche")
     print("5. Supprimer une tâche")
     print("6. Marquer comme terminée")
-    print("7. Quitter")
+    print("0. Quitter")
 
 
 def main():
@@ -145,7 +145,7 @@ def main():
             supprimer_tache(taches)
         elif choix == "6":
             marquer_terminee(taches)
-        elif choix == "7":
+        elif choix == "0":
             sauvegarder_taches(taches)
             print("Au revoir.")
             break
